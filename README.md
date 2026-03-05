@@ -8,7 +8,7 @@ See also HELP.md and LICENSE
 
 ### Added
 
-- Action to control monitor souce level (Set Monitor Source Level)
+- Action to control monitor source level (Set Monitor Source Level)
 - Action to control monitor PFL dim (Set Monitor PFL Dim)
 - Feedback for a channel strip's Sends-on-Fader status (SoF Active)
 - Presets for Sends-on-Fader
@@ -34,7 +34,7 @@ See also HELP.md and LICENSE
 - Reduced timeout until a console is no longer listed in the configuration IP dropdown from 60s to 20s
 - Console messages are handled more efficiently using a debounce function
 - Presets now use an expression for their name instead of a static string
-- Increased logging details in connection-handler to show the type of all messaages in the log output
+- Increased logging details in connection-handler to show the type of all messages in the log output
 
 ## 2.2.4
 
@@ -65,7 +65,7 @@ See also HELP.md and LICENSE
 - Action to set the automatic switch between Main and Alt input source -> "Set Channel/Aux Auto Source Switch"
 - Action to select whether a channel uses the Main or Alt input source -> "Set Channel/Aux Switch"
 - Action to edit a channel strip's Icon -> "Set Channel Icon"
-- Action to recall a schene by name -> "Recall Scene by Name"
+- Action to recall a scene by name -> "Recall Scene by Name"
 - Action to recall a scene by number -> "Recall Scene by Number"
 - Action to set light intensities of various console light sources -> "Set Light Intensities"
 - New colors for Wing firmware 3.1
@@ -78,7 +78,7 @@ See also HELP.md and LICENSE
 
 ### Changed
 
-- Version bumb of companion-module/base to 1.13
+- Version bump of companion-module/base to 1.13
 - Renamed color "Orange" to "Brown"
 - Loads of under-the-hood refactoring and code cleanup for future release with better maintainability
 
@@ -123,9 +123,8 @@ See also HELP.md and LICENSE
 
 ### Changed
 
-- Re-structued repository to accomodate for large number of commands (inspired by [ATEM](https://github.com/bitfocus/companion-module-bmd-atem))
-
-  - chaned from `action.ts` to `action/` as directory with one file per category
+- Re-structured repository to accommodate for large number of commands (inspired by [ATEM](https://github.com/bitfocus/companion-module-bmd-atem))
+  - changed from `action.ts` to `action/` as directory with one file per category
   - OSC commands are documented the `commands/` directory, with one file per category. Each command category is its own namespace.
 
 - Changed command names and unified commands:
