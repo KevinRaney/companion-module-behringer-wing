@@ -156,7 +156,7 @@ export function runTransition(
 		cmd,
 		current as number,
 		target,
-		getNumber(action, 'fadeDuration'),
+		getNumberWithVariables(action, 'fadeDuration', 0),
 		getAlgorithm(action, 'fadeAlgorithm'),
 		getCurve(action, 'fadeType'),
 		mapLinearToDb,

@@ -334,7 +334,14 @@ export function GetOnOffToggleDropdownWithVariables(
 export function GetPanoramaSlider(
 	id: string,
 	name?: string,
-): [CompanionInputFieldNumber, CompanionInputFieldNumber, CompanionInputFieldDropdown, CompanionInputFieldDropdown] {
+): [
+	CompanionInputFieldNumber,
+	CompanionInputFieldCheckbox,
+	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
+	CompanionInputFieldDropdown,
+	CompanionInputFieldDropdown,
+] {
 	return [
 		GetSlider(
 			name ?? 'Panorama',
@@ -357,7 +364,9 @@ export function GetPanoramaSliderWithVariables(
 	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
 	CompanionInputFieldTextInput,
+	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
 	CompanionInputFieldDropdown,
 	CompanionInputFieldDropdown,
 ] {
@@ -398,7 +407,14 @@ export function GetPanoramaSliderWithVariables(
 export function GetPanoramaDeltaSlider(
 	id: string,
 	name?: string,
-): [CompanionInputFieldNumber, CompanionInputFieldNumber, CompanionInputFieldDropdown, CompanionInputFieldDropdown] {
+): [
+	CompanionInputFieldNumber,
+	CompanionInputFieldCheckbox,
+	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
+	CompanionInputFieldDropdown,
+	CompanionInputFieldDropdown,
+] {
 	return [GetSlider(name ?? 'Panorama', id, -200, 200, 1, 0), ...FadeDurationChoice()]
 }
 
@@ -410,7 +426,9 @@ export function GetPanoramaDeltaSliderWithVariables(
 	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
 	CompanionInputFieldTextInput,
+	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
 	CompanionInputFieldDropdown,
 	CompanionInputFieldDropdown,
 ] {
@@ -476,7 +494,14 @@ export function GetGainSliderWithVariables(
 export function GetFaderInputField(
 	id: string,
 	name?: string,
-): [CompanionInputFieldNumber, CompanionInputFieldNumber, CompanionInputFieldDropdown, CompanionInputFieldDropdown] {
+): [
+	CompanionInputFieldNumber,
+	CompanionInputFieldCheckbox,
+	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
+	CompanionInputFieldDropdown,
+	CompanionInputFieldDropdown,
+] {
 	return [
 		GetNumberField(name ?? 'Level (dB)', id, -144, 10, 0.1, 0, true, 'Set the fader level of the selected target'),
 		...FadeDurationChoice(),
@@ -491,7 +516,9 @@ export function GetFaderInputFieldWithVariables(
 	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
 	CompanionInputFieldTextInput,
+	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
 	CompanionInputFieldDropdown,
 	CompanionInputFieldDropdown,
 ] {
@@ -533,7 +560,14 @@ export function GetFaderInputFieldWithVariables(
 export function GetFaderDeltaInputField(
 	id: string,
 	name?: string,
-): [CompanionInputFieldNumber, CompanionInputFieldNumber, CompanionInputFieldDropdown, CompanionInputFieldDropdown] {
+): [
+	CompanionInputFieldNumber,
+	CompanionInputFieldCheckbox,
+	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
+	CompanionInputFieldDropdown,
+	CompanionInputFieldDropdown,
+] {
 	return [GetNumberField(name ?? 'Level (dB)', id, -154, 154, 1, 0, true), ...FadeDurationChoice()]
 }
 
@@ -548,7 +582,9 @@ export function GetFaderDeltaInputFieldWithVariables(
 	CompanionInputFieldTextInput,
 	CompanionInputFieldNumber,
 	CompanionInputFieldTextInput,
+	CompanionInputFieldCheckbox,
 	CompanionInputFieldNumber,
+	CompanionInputFieldTextInput,
 	CompanionInputFieldDropdown,
 	CompanionInputFieldDropdown,
 ] {
